@@ -1,0 +1,21 @@
+{
+  "name": "轻账",
+  "icon": "yensign.circle.fill",
+  "color": "#111111",
+  "version": "1.0.0",
+  "runInApp": true,
+  "description": "Apple-minimalist zero-friction bookkeeping with native ObjC/FFI Vision OCR, voice & natural language capture, Shortcuts SnippetIntent, interactive Widgets, and Control Center entry.",
+  "localizedNames": {
+    "zh": "轻账",
+    "en": "LiteLedger"
+  },
+  "localizedDescriptions": {
+    "zh": "极简零摩擦记账：原生 ObjC Runtime + FFI Vision OCR 识图、语音/一句话记账、截屏浮窗确认、交互式小组件与控制中心直达。",
+    "en": "Minimalist zero-friction ledger with native ObjC/FFI Vision OCR, voice & natural-language capture, SnippetIntent confirmation, and interactive Widgets."
+  },
+  "intentInputTypes": [
+    "Images",
+    "Text",
+    "FileURLs"
+  ]
+}
